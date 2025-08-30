@@ -1,0 +1,22 @@
+body {
+    background-color: #f1f8e9;
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    padding: 40px;
+}
+
+.video-container {
+    margin: 25px auto;
+}
+
+.animated-box {
+    width: 255px;
+    height: 56px;
+    margin: 35px auto;
+    background-color: #2e7d32;
+    line-height: 56px;
+    color: #ffffff;
+    font-weight: bold;
+    border-radius: 12px;
+    position: relative;
+}
